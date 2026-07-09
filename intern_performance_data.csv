@@ -1,0 +1,21 @@
+TaskID,InternName,Department,TaskName,Difficulty,StartDate,EndDate,QualityScore,MentorFeedback
+1,Fatima Noor,Business Analytics,Documentation,Hard,6/8/2026,6/13/2026,2,Needs improvement in detail
+2,Bilal Raza,Data Science,SQL Query Optimization,Hard,6/22/2026,6/27/2026,2,Very punctual
+3,Sara Ahmed,Data Science,Market Research,Easy,6/12/2026,6/18/2026,5,Very punctual
+4,Ali Khan,Business Analytics,Data Cleaning,Hard,6/10/2026,6/13/2026,4,Very punctual
+5,Ahmar ,Data Science,SQL Query Optimization,Hard,6/7/2026,6/12/2026,1,"Good, needs minor improvements"
+6,Ayesha Noor,Marketing,Data Cleaning,Medium,6/9/2026,6/14/2026,2,Very punctual
+7,Sundas Aziz,Business Analytics,Market Research,Easy,6/8/2026,6/11/2026,1,Very punctual
+8,Iqra Tariq,Marketing,Market Research,Medium,6/6/2026,6/12/2026,2,Very punctual
+9,Usman Sheikh,Marketing,Dashboard Creation,Medium,6/10/2026,6/14/2026,4,Excellent work
+10,Salima Bibi,Marketing,Documentation,Hard,6/21/2026,6/29/2026,2,Excellent work
+11,Noora Naveed,Data Science,Market Research,Easy,6/15/2026,6/16/2026,1,Excellent work
+12,Aziz Nazeer,Business Analytics,Market Research,Hard,6/19/2026,6/20/2026,3,Needs improvement in detail
+13,Sajid Ali,Data Science,SQL Query Optimization,Medium,6/7/2026,6/16/2026,4,Excellent work
+14,Jamila Akhter,Data Science,Dashboard Creation,Hard,6/23/2026,7/1/2026,5,Needs improvement in detail
+15,Sania Qamar,Business Analytics,SQL Query Optimization,Easy,6/3/2026,6/8/2026,3,Excellent work
+16,Ahmad Ali,Business Analytics,Dashboard Creation,Hard,6/14/2026,6/21/2026,3,Excellent work
+17,Mohsina Nabi,Data Science,Dashboard Creation,Hard,6/7/2026,6/8/2026,4,Average performance
+18,Aina Yar,Business Analytics,Documentation,Hard,6/13/2026,6/17/2026,5,Needs improvement in detail
+19,Bilal Raza,Marketing,Market Research,Medium,6/13/2026,6/22/2026,5,Very punctual
+20,Suria Akber,Marketing,Market Research,Medium,6/11/2026,6/18/2026,4,Excellent work
